@@ -1,22 +1,26 @@
-# Lesson Ideas — temporary recovery URL
+# Lesson Ideas — old link (PERMANENT, do not delete)
 
-This repo restores the old public path so any ideas saved under the previous link can be exported.
+**Do not delete this repo.** It keeps the app's original public link alive:
 
-**Live URL (after Pages is enabled):**  
 https://anthonyjonesdavid-cmyk.github.io/lp-df5a03dd6780/
 
-## One-time setup (30 seconds)
+The real app lives in the `lesson-ideas` repo:
+https://anthonyjonesdavid-cmyk.github.io/lesson-ideas/
 
-1. Open https://github.com/anthonyjonesdavid-cmyk/lp-df5a03dd6780/settings/pages  
-2. Under **Source**, choose **Deploy from a branch**  
-3. Branch: `main` / folder: `/ (root)` → Save  
-4. Wait ~1 minute, then open the live URL above on the **same phone/browser** that used the old app.
+## Why this repo exists
 
-## How to recover
+The app was first published under this repo's auto-generated name. Lesson data is
+stored in the browser on each device, tied to the link used — so when this repo was
+deleted during the move to `lesson-ideas`, the old link 404'd and ideas saved under
+it became unreachable (December 2026).
 
-1. Open the recovery URL on the device that has the data.  
-2. Tap **Export backup** and save the JSON file.  
-3. Go to the current app: https://anthonyjonesdavid-cmyk.github.io/lesson-ideas/  
-4. Settings → **Import backup** and choose the file.
+This repo was restored on Dec 25, 2026, first as a recovery page (data has since
+been exported and imported into the current app), and now as a permanent
+moved-page:
 
-You can delete this repo after the data is safely imported.
+- If a device still has ideas saved under the old link, the page offers an
+  **Export backup** instead of redirecting, so nothing is stranded.
+- Otherwise it forwards visitors to the current app automatically.
+
+Deleting this repo again would re-break the old link for anyone who still has it
+saved. It costs nothing to keep. Leave it here.
